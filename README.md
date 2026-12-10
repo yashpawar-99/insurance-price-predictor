@@ -11,3 +11,6 @@ insurance-price-predictor/
 ├── EDA.ipynb          # Exploratory Data Analysis, feature engineering, model training & evaluation
 ├── insurance.csv      # Dataset containing customer demographic and medical cost records
 └── README.md          # Project documentation
+
+
+
